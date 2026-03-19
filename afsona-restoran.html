@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afsona Restoran — Farg'onadagi Eng Yaxshi Tanlov</title>
+<meta name="description" content="Afsona Restoran — Farg'ona viloyatida oilaviy ovqatlanish va to'y marosimlari uchun mukammal joy. +998 91 688 96 96">
+<meta name="keywords" content="Restoran Farg'ona, To'yxona Farg'ona, Afsona Restoran, Farg'ona restoran, Farg'ona to'y zali">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --burgundy: #6B1A2A;
+    --burgundy-deep: #4A0E1A;
+    --burgundy-light: #8B2A3A;
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --cream: #FAF6F0;
+    --beige: #F0E8DC;
+    --text-dark: #1A0A0E;
+    --text-mid: #4A3540;
+    --text-light: #8A7A80;
+    --white: #FFFFFF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(26, 10, 14, 0.92);
+    backdrop-filter: blur(12px);
+    padding: 16px 40px;
+    display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 1px solid rgba(201, 168, 76, 0.3);
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    letter-spacing: 0.05em;
+  }
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--burgundy-deep) !important;
+    padding: 8px 20px;
+    border-radius: 2px;
+    font-weight: 600 !important;
+    transition: background 0.3s !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--burgundy-deep) !important; }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--burgundy-deep) 0%, #2A0810 40%, #1A0508 100%);
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    padding: 120px 40px 80px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: 
+      radial-gradient(ellipse 60% 50% at 70% 40%, rgba(201,168,76,0.08) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 20% 70%, rgba(107,26,42,0.4) 0%, transparent 60%);
+  }
+  .hero-pattern {
+    position: absolute; inset: 0; opacity: 0.04;
+    background-image: 
+      repeating-linear-gradient(45deg, var(--gold) 0, var(--gold) 1px, transparent 0, transparent 50%);
+    background-size: 20px 20px;
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    text-align: center; max-width: 780px;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.4);
+    padding: 6px 16px;
+    border-radius: 30px;
+    margin-bottom: 28px;
+  }
+  .hero-badge span { color: var(--gold-light); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500; }
+  .stars-inline { color: var(--gold); font-size: 0.9rem; }
+
+  .hero h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+    font-weight: 400;
+  }
+  .hero-sub {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 48px;
+    font-weight: 300;
+    line-height: 1.7;
+    letter-spacing: 0.02em;
+  }
+  .hero-btns {
+    display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 60px;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--burgundy-deep);
+    padding: 16px 36px;
+    border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.3); }
+  .btn-outline {
+    background: transparent;
+    color: var(--cream);
+    padding: 16px 36px;
+    border-radius: 2px;
+    border: 1px solid rgba(255,255,255,0.3);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); transform: translateY(-2px); }
+
+  .hero-stats {
+    display: flex; justify-content: center; gap: 48px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* Scroll indicator */
+  .scroll-line {
+    position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+  }
+  .scroll-line span { color: rgba(255,255,255,0.3); font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; }
+  .scroll-line::after {
+    content: '';
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, rgba(201,168,76,0.6), transparent);
+    animation: scrollPulse 2s infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.4; transform: scaleY(1); }
+    50% { opacity: 1; transform: scaleY(1.1); }
+  }
+
+  /* ─── SECTION BASE ─── */
+  section { padding: 100px 40px; }
+  .section-tag {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+  .section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+  }
+  .section-title em { font-style: italic; color: var(--burgundy); }
+  .section-title.light { color: var(--cream); }
+  .section-title.light em { color: var(--gold-light); }
+  .divider {
+    width: 60px; height: 2px;
+    background: linear-gradient(to right, var(--gold), transparent);
+    margin-bottom: 32px;
+  }
+
+  /* ─── ABOUT ─── */
+  .about {
+    background: var(--cream);
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: center;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .about-visual {
+    position: relative;
+  }
+  .about-img-main {
+    width: 100%; height: 480px;
+    background: linear-gradient(135deg, var(--burgundy-deep), var(--burgundy-light));
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 4rem;
+  }
+  .about-img-accent {
+    position: absolute;
+    bottom: -30px; right: -30px;
+    width: 160px; height: 160px;
+    background: var(--gold);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--burgundy-deep);
+    text-align: center;
+    padding: 20px;
+    line-height: 1.4;
+  }
+  .about-text p {
+    color: var(--text-mid);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1rem;
+  }
+  .about-features {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 16px; margin-top: 32px;
+  }
+  .feature-chip {
+    display: flex; align-items: center; gap: 10px;
+    padding: 12px 16px;
+    background: var(--beige);
+    border-radius: 2px;
+    border-left: 3px solid var(--gold);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-dark);
+  }
+
+  /* ─── SERVICES ─── */
+  .services-section {
+    background: var(--burgundy-deep);
+    position: relative; overflow: hidden;
+  }
+  .services-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,168,76,0.06) 0%, transparent 60%);
+  }
+  .services-inner {
+    max-width: 1200px; margin: 0 auto;
+    position: relative; z-index: 2;
+  }
+  .services-header {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; margin-bottom: 60px; align-items: end;
+  }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+  .service-card {
+    background: rgba(255,255,255,0.04);
+    padding: 48px 36px;
+    border-top: 1px solid rgba(201,168,76,0.2);
+    transition: background 0.3s;
+  }
+  .service-card:hover { background: rgba(201,168,76,0.06); }
+  .service-icon {
+    font-size: 2.5rem; margin-bottom: 20px;
+  }
+  .service-card h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 12px;
+  }
+  .service-card p {
+    color: rgba(255,255,255,0.5);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .btn-ghost {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: gap 0.3s;
+  }
+  .btn-ghost:hover { gap: 14px; }
+  .services-text p {
+    color: rgba(255,255,255,0.5);
+    line-height: 1.8;
+    font-size: 0.95rem;
+  }
+
+  /* ─── GALLERY ─── */
+  .gallery-section {
+    background: var(--cream);
+  }
+  .gallery-inner {
+    max-width: 1200px; margin: 0 auto;
+  }
+  .gallery-header {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    margin-bottom: 48px;
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 220px 220px;
+    gap: 12px;
+  }
+  .gallery-item {
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    background: var(--beige);
+    transition: transform 0.3s;
+  }
+  .gallery-item:hover { transform: scale(1.01); }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-item.tall { grid-row: span 2; }
+  .gallery-item.wide { grid-column: span 2; }
+  .gallery-img {
+    width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem;
+  }
+  .g1 { background: linear-gradient(135deg, #3D0B14, #6B1A2A); }
+  .g2 { background: linear-gradient(135deg, #8B5E0A, #C9A84C); }
+  .g3 { background: linear-gradient(135deg, #1A3D20, #2D6B38); }
+  .g4 { background: linear-gradient(135deg, #0A2A3D, #1A5C7A); }
+  .g5 { background: linear-gradient(135deg, #3D2A0A, #8B6B1A); }
+  .g6 { background: linear-gradient(135deg, #2A0A3D, #5C1A8B); }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: rgba(107,26,42,0.7);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity 0.3s;
+    color: white; font-size: 2rem;
+  }
+
+  /* ─── REVIEWS ─── */
+  .reviews-section {
+    background: var(--beige);
+  }
+  .reviews-inner {
+    max-width: 1200px; margin: 0 auto;
+  }
+  .reviews-header { text-align: center; margin-bottom: 60px; }
+  .rating-display {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: white;
+    padding: 16px 28px;
+    border-radius: 4px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+  .rating-big {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--burgundy);
+    line-height: 1;
+  }
+  .rating-info .stars { color: var(--gold); font-size: 1.2rem; display: block; margin-bottom: 4px; }
+  .rating-info small { color: var(--text-light); font-size: 0.8rem; }
+  .reviews-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .review-card {
+    background: white;
+    padding: 32px;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    border-top: 3px solid var(--gold);
+    position: relative;
+  }
+  .review-card::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    color: var(--beige);
+    position: absolute;
+    top: 10px; right: 20px;
+    line-height: 1;
+  }
+  .review-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 14px; }
+  .review-text {
+    color: var(--text-mid);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+  .reviewer-name {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+  }
+
+  /* ─── WEDDING ─── */
+  .wedding-section {
+    background: linear-gradient(to bottom right, var(--burgundy-deep), #2A0810);
+    position: relative; overflow: hidden;
+  }
+  .wedding-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 40px,
+      rgba(201,168,76,0.02) 40px,
+      rgba(201,168,76,0.02) 41px
+    );
+  }
+  .wedding-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: center;
+    position: relative; z-index: 2;
+  }
+  .wedding-visual {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    height: 500px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 5rem;
+    position: relative;
+  }
+  .wedding-visual-badge {
+    position: absolute;
+    bottom: 24px; left: 24px; right: 24px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 16px 20px;
+    border-radius: 2px;
+    display: flex; gap: 24px;
+  }
+  .w-stat { text-align: center; flex: 1; }
+  .w-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    display: block;
+  }
+  .w-label {
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.4);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  .wedding-text p {
+    color: rgba(255,255,255,0.6);
+    line-height: 1.8;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+  }
+  .wedding-features {
+    display: flex; flex-direction: column; gap: 12px;
+    margin: 28px 0 36px;
+  }
+  .w-feature {
+    display: flex; align-items: center; gap: 12px;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.9rem;
+  }
+  .w-feature::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ─── CONTACT ─── */
+  .contact-section { background: var(--cream); }
+  .contact-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+  .contact-info { }
+  .contact-info p {
+    color: var(--text-mid);
+    line-height: 1.8;
+    margin-bottom: 36px;
+    font-size: 0.95rem;
+  }
+  .contact-items { display: flex; flex-direction: column; gap: 20px; }
+  .contact-item {
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .contact-icon {
+    width: 44px; height: 44px;
+    background: var(--burgundy);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .contact-item-text strong {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+  .contact-item-text a, .contact-item-text p {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: 0.95rem;
+    margin: 0;
+  }
+  .contact-item-text a:hover { color: var(--burgundy); }
+
+  .map-placeholder {
+    margin-top: 24px;
+    height: 200px;
+    background: var(--beige);
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+  .map-placeholder iframe { width: 100%; height: 100%; border: none; }
+
+  /* ─── FORM ─── */
+  .form-container {
+    background: white;
+    padding: 48px;
+    border-radius: 4px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--gold);
+  }
+  .form-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--burgundy-deep);
+    margin-bottom: 8px;
+  }
+  .form-sub {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-bottom: 32px;
+  }
+  .form-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .form-group {
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .form-group.full { grid-column: span 2; }
+  .form-group label {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--text-mid);
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 12px 16px;
+    border: 1px solid #E0D8D0;
+    border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    background: var(--cream);
+    transition: border-color 0.3s;
+    outline: none;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--gold);
+  }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+  .btn-submit {
+    width: 100%;
+    background: var(--burgundy);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 16px;
+    transition: background 0.3s;
+  }
+  .btn-submit:hover { background: var(--burgundy-light); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--text-dark);
+    padding: 60px 40px 30px;
+  }
+  .footer-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px; margin-bottom: 48px;
+  }
+  .footer-brand .brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 12px;
+  }
+  .footer-brand p {
+    color: rgba(255,255,255,0.4);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    max-width: 280px;
+  }
+  .footer-heading {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-links a {
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer-bottom p {
+    color: rgba(255,255,255,0.25);
+    font-size: 0.8rem;
+  }
+
+  /* ─── STICKY MOBILE CALL ─── */
+  .sticky-call {
+    display: none;
+    position: fixed; bottom: 0; left: 0; right: 0;
+    z-index: 200;
+    background: var(--burgundy-deep);
+    border-top: 2px solid var(--gold);
+    padding: 12px 20px;
+    gap: 12px;
+  }
+  .sticky-call a {
+    flex: 1;
+    padding: 14px;
+    border-radius: 2px;
+    text-align: center;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .sticky-call .call-btn {
+    background: var(--gold);
+    color: var(--burgundy-deep);
+  }
+  .sticky-call .book-btn {
+    background: transparent;
+    color: var(--gold-light);
+    border: 1px solid rgba(201,168,76,0.5);
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    nav { padding: 14px 20px; }
+    .nav-links { display: none; }
+    section { padding: 60px 20px; }
+    .about { grid-template-columns: 1fr; gap: 40px; }
+    .about-img-main { height: 300px; }
+    .about-img-accent { display: none; }
+    .services-grid { grid-template-columns: 1fr; gap: 0; }
+    .services-header { grid-template-columns: 1fr; gap: 20px; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+    .gallery-item.tall { grid-row: auto; }
+    .gallery-item.wide { grid-column: auto; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .wedding-inner { grid-template-columns: 1fr; gap: 40px; }
+    .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+    .form-container { padding: 28px 24px; }
+    .form-grid { grid-template-columns: 1fr; }
+    .form-group.full { grid-column: auto; }
+    .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    .hero-stats { gap: 24px; }
+    .sticky-call { display: flex; }
+    body { padding-bottom: 70px; }
+  }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 2.2rem; }
+    .hero-btns { flex-direction: column; align-items: center; }
+    .btn-primary, .btn-outline { width: 100%; max-width: 300px; justify-content: center; }
+  }
+
+  /* animations */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero-content > * {
+    animation: fadeUp 0.8s ease forwards;
+    opacity: 0;
+  }
+  .hero-content > *:nth-child(1) { animation-delay: 0.1s; }
+  .hero-content > *:nth-child(2) { animation-delay: 0.25s; }
+  .hero-content > *:nth-child(3) { animation-delay: 0.4s; }
+  .hero-content > *:nth-child(4) { animation-delay: 0.55s; }
+  .hero-content > *:nth-child(5) { animation-delay: 0.7s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Afsona</div>
+  <ul class="nav-links">
+    <li><a href="#about">Haqida</a></li>
+    <li><a href="#services">Xizmatlar</a></li>
+    <li><a href="#gallery">Galereya</a></li>
+    <li><a href="#reviews">Sharhlar</a></li>
+    <li><a href="#wedding">To'yxona</a></li>
+    <li><a href="#contact" class="nav-cta">Band Qilish</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="stars-inline">★★★★½</span>
+      <span>4.5 Reyting · 15 ta Sharh</span>
+    </div>
+    <h1>Afsona Restoran —<br><em>Farg'onadagi Eng</em><br>Yaxshi Tanlov</h1>
+    <p class="hero-sub">Oilaviy ovqatlanish va to'y marosimlari uchun<br>mukammal joy. Yuqori sifat, issiq muhit.</p>
+    <div class="hero-btns">
+      <a href="tel:+998916889696" class="btn-primary">📞 Hozir Qo'ng'iroq Qiling</a>
+      <a href="#contact" class="btn-outline">📝 Joy Band Qilish</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">4.5⭐</span>
+        <span class="stat-label">Reyting</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">15+</span>
+        <span class="stat-label">Sharhlar</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">08:00</span>
+        <span class="stat-label">Ochilish Vaqti</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3</span>
+        <span class="stat-label">Xizmat Turi</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-line"><span>Pastga</span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about">
+    <div class="about-visual">
+      <div class="about-img-main">🍽️</div>
+      <div class="about-img-accent">
+        Farg'ona Viloyatida<br>Eng Yaxshi<br>Restoran
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-tag">Biz Haqimizda</div>
+      <h2 class="section-title">Sevgi bilan<br><em>pishirilgan taomlar</em></h2>
+      <div class="divider"></div>
+      <p>Afsona Restoran Farg'ona viloyatida joylashgan, oilaviy muhit va yuqori sifatli xizmat bilan mashhur maskan. Bizning asosiy maqsadimiz — har bir mehmonni uyda his ettirishdir.</p>
+      <p>Biz mahalliy mahsulotlardan tayyorlangan an'anaviy o'zbek taomlarini zamonaviy uslubda taqdim etamiz. Har bir taom sevgi va e'tibor bilan pishiriladi.</p>
+      <p>Restoranimizda nafaqat oddiy ovqat, balki to'y va muhim tadbirlar uchun maxsus zal ham mavjud. Har qanday bayramingizni biz bilan o'tkazing!</p>
+      <div class="about-features">
+        <div class="feature-chip">🍳 Mahalliy Taomlar</div>
+        <div class="feature-chip">💒 To'yxona Mavjud</div>
+        <div class="feature-chip">🚗 Olib Ketish</div>
+        <div class="feature-chip">👨‍👩‍👧 Oilaviy Muhit</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="services-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-tag" style="color:var(--gold)">Xizmatlarimiz</div>
+        <h2 class="section-title light">Sizga kerakli<br><em>hamma narsa</em></h2>
+      </div>
+      <div class="services-text">
+        <p>Restoranimizda har xil ehtiyojlar uchun keng qamrovli xizmatlar taqdim etiladi. Oddiy tushlik dan tortib katta to'ylargacha.</p>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🍽️</div>
+        <h3>Ichkarida Ovqatlanish</h3>
+        <p>Qulay va iliq muhitda oilangiz yoki do'stlaringiz bilan dam oling. Yuqori sifatli xizmat va mazali taomlar.</p>
+        <a href="#contact" class="btn-ghost">Joy Band Qilish →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛍️</div>
+        <h3>Olib Ketish Xizmati</h3>
+        <p>Uyingizda dam olishni afzal ko'rasizmi? Bizning mazali taomlarni oldindan buyurtma bering va olib keting.</p>
+        <a href="tel:+998916889696" class="btn-ghost">Qo'ng'iroq Qilish →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💒</div>
+        <h3>To'yxona va Tadbirlar</h3>
+        <p>Maxsus zal to'y va muhim tadbirlar uchun. Professional xizmat, bezak va unutilmas taassurotlar.</p>
+        <a href="#wedding" class="btn-ghost">Batafsil →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="gallery-inner">
+    <div class="gallery-header">
+      <div>
+        <div class="section-tag">Galereya</div>
+        <h2 class="section-title">Bizning <em>muhitimiz</em></h2>
+      </div>
+      <a href="#contact" class="btn-ghost" style="color:var(--burgundy)">Barcha Rasmlar →</a>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall g1">
+        <div class="gallery-img">🏛️</div>
+        <div class="gallery-overlay">🔍</div>
+      </div>
+      <div class="gallery-item g2">
+        <div class="gallery-img">🍲</div>
+        <div class="gallery-overlay">🔍</div>
+      </div>
+      <div class="gallery-item g3">
+        <div class="gallery-img">🥗</div>
+        <div class="gallery-overlay">🔍</div>
+      </div>
+      <div class="gallery-item g4">
+        <div class="gallery-img">💒</div>
+        <div class="gallery-overlay">🔍</div>
+      </div>
+      <div class="gallery-item wide g5">
+        <div class="gallery-img">🎊</div>
+        <div class="gallery-overlay">🔍</div>
+      </div>
+      <div class="gallery-item g6">
+        <div class="gallery-img">☕</div>
+        <div class="gallery-overlay">🔍</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+  <div class="reviews-inner">
+    <div class="reviews-header">
+      <div class="section-tag">Mijozlar Fikri</div>
+      <h2 class="section-title">Bizning <em>sharhlar</em></h2>
+      <div class="rating-display">
+        <div class="rating-big">4.5</div>
+        <div class="rating-info">
+          <span class="stars">★★★★½</span>
+          <small>15 ta sharh · Google</small>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Juda yaxshi restoran! Taomlar mazali, xizmat tez va muloyim. Oila bilan kelganimizda hammamiz mamnun bo'ldik.</p>
+        <span class="reviewer-name">Aziz T.</span>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Zo'r 🥀❤️ Restoranni to'yxonasi ham bor, juda chiroyli bezatilgan. To'yimizni shu yerda o'tkazdik, hammasi mukammal edi!</p>
+        <span class="reviewer-name">Malika S.</span>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">Farg'onadagi eng yaxshi restoranlardan biri. Muhit juda iliq va qulay, taomlar sifatli. Albatta qayta kelamiz!</p>
+        <span class="reviewer-name">Jahongir M.</span>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:36px;">
+      <a href="https://maps.google.com" target="_blank" class="btn-outline" style="display:inline-flex; color:var(--burgundy); border-color:var(--burgundy); padding:12px 28px;">Barcha Sharhlarni Ko'rish →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WEDDING -->
+<section class="wedding-section" id="wedding">
+  <div class="wedding-inner">
+    <div class="wedding-visual">
+      💒
+      <div class="wedding-visual-badge">
+        <div class="w-stat">
+          <span class="w-num">200+</span>
+          <span class="w-label">Mehmon Sig'imi</span>
+        </div>
+        <div class="w-stat">
+          <span class="w-num">100+</span>
+          <span class="w-label">To'ylar O'tkazildi</span>
+        </div>
+        <div class="w-stat">
+          <span class="w-num">5★</span>
+          <span class="w-label">Xizmat Sifati</span>
+        </div>
+      </div>
+    </div>
+    <div class="wedding-text">
+      <div class="section-tag">To'yxona</div>
+      <h2 class="section-title light">To'y va Tadbirlar Uchun<br><em>Maxsus Zal</em></h2>
+      <div class="divider"></div>
+      <p>Hayotingizdagi eng muhim kunni biz bilan o'tkazing. Afsona Restoran to'yxonasi zamonaviy bezak, professional xizmat va unutilmas taassurotlar taqdim etadi.</p>
+      <p>Bizning tajribali jamoamiz sizning har bir istaklaringizni amalga oshirishga tayyor. To'ydan tortib korxona tadbirlarigacha.</p>
+      <div class="wedding-features">
+        <div class="w-feature">200+ mehmon sig'imi</div>
+        <div class="w-feature">Zamonaviy audio-video jihozlar</div>
+        <div class="w-feature">Professional bezak xizmati</div>
+        <div class="w-feature">An'anaviy va zamonaviy menyular</div>
+        <div class="w-feature">Bepul parking</div>
+        <div class="w-feature">Individual yondashuv</div>
+      </div>
+      <a href="#contact" class="btn-primary">📝 To'y Uchun Band Qilish</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <div class="section-tag">Aloqa</div>
+      <h2 class="section-title">Biz bilan<br><em>bog'laning</em></h2>
+      <div class="divider"></div>
+      <p>Savol yoki buyurtmangiz bormi? Biz har doim siz uchun tayyormiz. Qo'ng'iroq qiling yoki formani to'ldiring.</p>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-text">
+            <strong>Telefon</strong>
+            <a href="tel:+998916889696">+998 91 688 96 96</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text">
+            <strong>Manzil</strong>
+            <p>F64C+XP6, Serova, Farg'ona Viloyati, O'zbekiston</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕒</div>
+          <div class="contact-item-text">
+            <strong>Ish Vaqti</strong>
+            <p>Har kuni: 08:00 – 23:00</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div class="contact-item-text">
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/998916889696">+998 91 688 96 96</a>
+          </div>
+        </div>
+      </div>
+      <div class="map-placeholder">
+        <iframe
+          src="https://maps.google.com/maps?q=Afsona+Restoran+Fargona+Uzbekistan&output=embed"
+          allowfullscreen loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <div class="form-container">
+      <div class="form-title">Joy Band Qilish</div>
+      <p class="form-sub">Formani to'ldiring, biz siz bilan tez orada bog'lanamiz</p>
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Ism *</label>
+            <input type="text" placeholder="Ismingiz" required>
+          </div>
+          <div class="form-group">
+            <label>Telefon *</label>
+            <input type="tel" placeholder="+998 __ ___ __ __" required>
+          </div>
+          <div class="form-group">
+            <label>Sana *</label>
+            <input type="date" required>
+          </div>
+          <div class="form-group">
+            <label>Mehmonlar Soni *</label>
+            <select required>
+              <option value="">Tanlang</option>
+              <option>1-5 kishi</option>
+              <option>5-20 kishi</option>
+              <option>20-50 kishi</option>
+              <option>50-100 kishi</option>
+              <option>100-200 kishi</option>
+              <option>200+ kishi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tadbir Turi</label>
+            <select>
+              <option value="">Tanlang</option>
+              <option>Oddiy Ovqatlanish</option>
+              <option>To'y</option>
+              <option>Tug'ilgan Kun</option>
+              <option>Korporativ Tadbir</option>
+              <option>Boshqa</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Vaqt</label>
+            <input type="time">
+          </div>
+          <div class="form-group full">
+            <label>Qo'shimcha Xabar</label>
+            <textarea placeholder="Maxsus so'rovlar, savollar..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit">📨 Buyurtma Yuborish</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-name">Afsona Restoran</span>
+      <p>Farg'ona viloyatida oilaviy muhit va yuqori sifatli xizmat bilan mashhur maskan. Har bir mehmon bizga aziz.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Tezkor Havolalar</div>
+      <ul class="footer-links">
+        <li><a href="#about">Biz Haqimizda</a></li>
+        <li><a href="#services">Xizmatlar</a></li>
+        <li><a href="#gallery">Galereya</a></li>
+        <li><a href="#reviews">Sharhlar</a></li>
+        <li><a href="#wedding">To'yxona</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Aloqa</div>
+      <ul class="footer-links">
+        <li><a href="tel:+998916889696">+998 91 688 96 96</a></li>
+        <li><a href="https://wa.me/998916889696">WhatsApp</a></li>
+        <li><a href="#">Farg'ona Viloyati</a></li>
+        <li><a href="#">08:00 – 23:00</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-inner" style="padding-top:0; margin-top:0; margin-bottom:0;">
+    <div class="footer-bottom" style="max-width:1200px; margin:0 auto; border-top:1px solid rgba(255,255,255,0.08); padding-top:24px; display:flex; justify-content:space-between;">
+      <p>© 2024 Afsona Restoran. Barcha huquqlar himoyalangan.</p>
+      <p style="color:rgba(255,255,255,0.25);font-size:0.8rem">Restoran Farg'ona · To'yxona Farg'ona</p>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CALL -->
+<div class="sticky-call">
+  <a href="tel:+998916889696" class="call-btn">📞 Qo'ng'iroq Qilish</a>
+  <a href="#contact" class="book-btn">📝 Band Qilish</a>
+</div>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('.btn-submit');
+  btn.textContent = '✅ Buyurtma Yuborildi!';
+  btn.style.background = '#1A5C2A';
+  setTimeout(() => {
+    btn.textContent = '📨 Buyurtma Yuborish';
+    btn.style.background = '';
+    e.target.reset();
+  }, 3000);
+}
+
+// Smooth nav highlight
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY + 80;
+  sections.forEach(s => {
+    const link = document.querySelector(`.nav-links a[href="#${s.id}"]`);
+    if (!link) return;
+    if (y >= s.offsetTop && y < s.offsetTop + s.offsetHeight) {
+      link.style.color = 'var(--gold-light)';
+    } else {
+      link.style.color = '';
+    }
+  });
+});
+</script>
+</body>
+</html>
